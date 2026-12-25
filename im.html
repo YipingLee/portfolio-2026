@@ -9,7 +9,7 @@
 <meta property="og:description" content="Three chat apps, a lot of forwarding, and the decision to stop treating messages as chat.">
 <link rel="alternate" hreflang="zh-Hant" href="im_zh.html">
 <link rel="icon" href="img/favicon.ico">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 <script src="js/site.js" defer></script>
 </head>
 <body>
@@ -21,8 +21,12 @@
 <div class="cover"><img src="img/banner-im.webp" width="2190" height="804" alt=""></div>
 <p>A parent wants to change a class time, so they message their advisor on LINE. Another uses WhatsApp, another WeChat. The advisor copies the message to scheduling, waits, copies the answer back, and then does it again for the next one.</p>
 <p>It mostly worked, until someone took a day off. The history was in one person's phone, and nobody else could tell what had been promised.</p>
+<h2>First, asking everyone how they work</h2>
+<p>I interviewed customer service, advisors, the people who handle scheduling, and their managers, and went back through the meeting notes. The problems came down to four, and each one shaped part of the design.</p>
+<table class="finds"><thead><tr><th>What we heard</th><th>What we made</th></tr></thead><tbody><tr><td>Messages are spread across LINE, WhatsApp and WeChat, with no full record.</td><td data-h="What we made">Questions and conversations live in the parent app, all in one place.</td></tr><tr><td>About half of parents skip customer service and go straight to their advisor.</td><td data-h="What we made">Cases can be claimed or assigned, so there is always a visible owner.</td></tr><tr><td>Each advisor spends around 100 minutes a week forwarding messages.</td><td data-h="What we made">“My cases” lists only what is assigned to them.</td></tr><tr><td>The same questions get answered again and again, each time differently.</td><td data-h="What we made">Saved replies, managed in one place.</td></tr></tbody></table>
+<p>“About half” and “100 minutes” were our estimates at the time, not numbers from a system.</p>
 <h2>A chat room wasn't the answer</h2>
-<p>I talked with customer service, advisors, the people who handle scheduling, and their managers. The obvious idea was to build our own chat. But a new chat room would have the same problem as the old ones: messages scroll away, and no one owns them.</p>
+<p>The obvious idea was to build our own chat. But a new chat room would have the same problem as the old ones: messages scroll away, and you can't tell who is handling what.</p>
 <p>So we made each request a case. It has a topic, an owner and a status, and the conversation stays inside it. It is heavier than chatting, and we knew that. In return, someone can pick it up when you are away.</p>
 <figure class="phones" style="--n:4"><img src="img/im-ask_a_quesion_1.webp" width="480" height="1016" alt="Parent app screen 1" loading=lazy><img src="img/im-ask_a_quesion_2.webp" width="480" height="1016" alt="Parent app screen 2" loading=lazy><img src="img/im-ask_a_quesion_3.webp" width="480" height="1016" alt="Parent app screen 3" loading=lazy><img src="img/im-ask_a_quesion_4.webp" width="480" height="1016" alt="Parent app screen 4" loading=lazy></figure>
 <p>Parents choose a topic before they write. It is one extra tap, and it sends the question to the right person the first time.</p>
@@ -31,10 +35,14 @@
 <figure><img src="img/im-dashboard.webp" width="1500" height="919" alt="Dashboard of waiting cases" loading=lazy></figure>
 <p>Advisors have a page of their own, with only the cases assigned to them.</p>
 <figure><img src="img/im-my_task.webp" width="1500" height="919" alt="An advisor&#x27;s own cases" loading=lazy></figure>
+<p>For common questions they can drop in a saved reply instead of typing it again.</p>
+<figure><img src="img/im-canned.webp" width="1600" height="980" alt="Choosing a saved reply" loading=lazy></figure>
 <h2>Three months</h2>
 <p>We had three months for web, iOS and Android, so we used Sendbird for the messaging itself instead of building it. That meant living with its limits on search and message history.</p>
 <h2>The number I don't have</h2>
-<p>Before launch we estimated the team would save around 50 hours of forwarding a week. We never measured it afterwards. So the honest answer is that I don't know. If I did it again, I would record the “before” while it still exists.</p>
+<p>Before launch we worked out how much forwarding the new system could save.</p>
+<dl class="stats"><div><dt>100 min</dt><dd>per advisor, per week</dd></div><div><dt>30</dt><dd>advisors</dd></div><div><dt>50 hrs</dt><dd>a week for the team (estimate)</dd></div></dl>
+<p>We never measured it again after launch, so I don't know how much time it really saved. If I did it again, I would record how long things took before launch, so there would be something to compare with.</p>
 <p class="with">Made together with PMs, engineers, customer service and advisors.</p>
 <nav class="on"><span class="when">Next</span><a href="oneanswer.html">Stuck on one question at night</a><a class="all" href="index.html">All projects</a></nav>
 </article>

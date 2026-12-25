@@ -9,7 +9,7 @@
 <meta property="og:description" content="幫補習班設計的學習平台，重點放在成績出來之後，老師可以怎麼幫學生補弱點。">
 <link rel="alternate" hreflang="en" href="onelink_plus.html">
 <link rel="icon" href="img/favicon.ico">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 <script src="js/site.js" defer></script>
 </head>
 <body>
@@ -21,6 +21,9 @@
 <div class="cover"><img src="img/banner-onelink_plus.webp" width="2190" height="804" alt=""></div>
 <p>台灣的補習班進度通常會比學校快一到兩週。學生先預習、來上課、再考試，老師則要忙著派考卷、催還沒寫完的人，最後再一份一份對成績。</p>
 <p>成績有的在紙本上，有的在 Excel，有的在 LINE 群組裡。查分數還算簡單，但要知道學生是哪個觀念不懂、接下來該練什麼，就很花時間了。</p>
+<h2>先了解補習班怎麼運作</h2>
+<p>我們比較了台灣和國外的學習平台，PM 也實際到合作的補習班，觀察老師一天是怎麼工作的。整理之後，最常出現的問題有四個。</p>
+<table class="finds"><thead><tr><th>看到的問題</th><th>後來的做法</th></tr></thead><tbody><tr><td>老師要切換好幾個工具，才知道學生的進度。</td><td data-h="後來的做法">綜合報表一頁就能看到平均答對率、評量數和最弱的知識點。</td></tr><tr><td>派測驗、追進度都靠人工。</td><td data-h="後來的做法">依照學校進度提前一到兩週自動派發，完成率即時更新。</td></tr><tr><td>很難看出哪個學生卡在哪個觀念。</td><td data-h="後來的做法">用熱圖對照每個知識點和每個學生的答對率。</td></tr><tr><td>補救時全班只能寫同一份考卷，已經會的也要再寫一次。</td><td data-h="後來的做法">只派錯題，答對的題目之後不會再出現。</td></tr></tbody></table>
 <h2>先把一週的流程排出來</h2>
 <p>公司本來就有 OneLink，我參與的是新版 OneLink+。我們先把老師和學生一週會做的事排成一個循環，再來決定要做哪些功能。這樣一來，考完試就會接著補救練習，不會考完就沒了。</p>
 <ol class="flow" style="--n:5"><li><b>預習</b>系統會提前一到兩週派發教材。</li><li><b>上課</b>老師上課用的，跟學生預習的是同一份教材。</li><li><b>測驗</b>考試還在進行，就能看到誰還沒寫完。</li><li><b>診斷</b>找出全班和每個學生比較弱的觀念。</li><li><b>補救</b>學生只要重寫錯的題目就好。</li></ol>
@@ -29,11 +32,16 @@
 <figure class=ui><img src="img/ol-heatmap.webp" width="1160" height="545" alt="知識點與學生的答對率熱圖" loading=lazy></figure>
 <p>班級報表也是同樣的邏輯，一打開會先看到全班最弱的部分，詳細圖表放在後面。</p>
 <figure class=ui><img src="img/ol-report.webp" width="647" height="747" alt="班級綜合報表" loading=lazy></figure>
+<p>活動總覽可以看到這週派了哪些內容，還有多少學生已經完成。</p>
+<figure><img src="img/ol-activity.webp" width="1500" height="919" alt="活動總覽" loading=lazy></figure>
 <h2>家長比較常看 LINE</h2>
 <p>很多家長不太會打開 App，所以重要通知除了發在 App，也會同步傳到 LINE。</p>
+<h2>累計有多少人用過</h2>
+<dl class="stats"><div><dt>402</dt><dd>間機構</dd></div><div><dt>6,197</dt><dd>個教師帳號</dd></div><div><dt>25,463</dt><dd>個學生帳號</dd></div><div><dt>248,620</dt><dd>次派發活動</dd></div></dl>
+<p>這些是平台歷年累計的數字，也包含公司自己的課程，不是每天都在使用的人數。</p>
 <h2>如果可以重來</h2>
 <p>這個專案我沒有直接訪談到老師，主要是看競品，還有 PM 從補習班帶回來的資訊。如果可以重來，我會先做一份很簡單的報表拿給老師看，問他們看完之後會想做什麼，再回來設計完整的畫面。</p>
-<p class="with">這個專案是和 PM、工程師一起完成的。平台歷年累計有 400 多間機構加入。</p>
+<p class="with">這個專案是和 PM、工程師一起完成的。</p>
 <nav class="on"><span class="when">下一篇</span><a href="im_zh.html">家長的訊息，<wbr>到底是誰要回？</a><a class="all" href="index_zh.html">回到所有專案</a></nav>
 </article>
 </main>

@@ -9,7 +9,7 @@
 <meta property="og:description" content="A learning platform for tutoring centers, and why I kept coming back to the step after the score.">
 <link rel="alternate" hreflang="zh-Hant" href="onelink_plus_zh.html">
 <link rel="icon" href="img/favicon.ico">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 <script src="js/site.js" defer></script>
 </head>
 <body>
@@ -21,6 +21,9 @@
 <div class="cover"><img src="img/banner-onelink_plus.webp" width="2190" height="804" alt=""></div>
 <p>Tutoring centers in Taiwan run one or two weeks ahead of school. Students preview a topic, sit through the lesson, take a test, and move on. Around every one of those steps, a teacher is quietly assigning papers, chasing the ones who haven't finished and checking results.</p>
 <p>The results lived on paper, in Excel and in LINE chats. You could find a score. It was much harder to see which concept a student was stuck on, and what to do next.</p>
+<h2>Learning how a tutoring center works</h2>
+<p>We compared learning platforms from Taiwan and abroad, and our PMs visited partner tutoring centers to see how teachers get through a day. Four problems kept coming up.</p>
+<table class="finds"><thead><tr><th>What we saw</th><th>What we made</th></tr></thead><tbody><tr><td>Teachers switch between several tools to see how students are doing.</td><td data-h="What we made">One class report with the average score, number of tests and weakest concepts.</td></tr><tr><td>Assigning tests and chasing completion is all manual.</td><td data-h="What we made">Work goes out one to two weeks ahead of school automatically, with live completion rates.</td></tr><tr><td>It's hard to tell which student is stuck on which concept.</td><td data-h="What we made">A heatmap of every concept against every student.</td></tr><tr><td>The whole class gets the same remedial paper, including what they already know.</td><td data-h="What we made">Only wrong answers are assigned again. Questions answered correctly drop out.</td></tr></tbody></table>
 <h2>Drawing it as a loop</h2>
 <p>The company already had a product called OneLink. I worked on the next version, OneLink+. Instead of listing features, we drew the week as a loop, so a test became the start of the next step rather than the end of one.</p>
 <ol class="flow" style="--n:5"><li><b>Preview</b>Materials go out one to two weeks early, automatically.</li><li><b>Class</b>Teachers use the same resources students previewed.</li><li><b>Test</b>Completion is visible while it is still going on.</li><li><b>Diagnosis</b>Weak concepts surface for the class and for each student.</li><li><b>Remedial</b>Students redo only what they got wrong.</li></ol>
@@ -29,11 +32,16 @@
 <figure class=ui><img src="img/ol-heatmap.webp" width="1160" height="545" alt="Heatmap of correct-answer rate by concept and student" loading=lazy></figure>
 <p>The class report follows the same idea. The first thing you see is the weakest concept, and the charts come after.</p>
 <figure class=ui><img src="img/ol-report.webp" width="647" height="747" alt="Class report" loading=lazy></figure>
+<p>The activity page shows everything that has been sent out this week, and how many students have finished.</p>
+<figure><img src="img/ol-activity.webp" width="1500" height="919" alt="Activity overview" loading=lazy></figure>
 <h2>Parents don't open the app</h2>
 <p>That was a useful thing to admit. Important messages went out through both the app and LINE, because LINE is where parents already are.</p>
+<h2>How many people have used it</h2>
+<dl class="stats"><div><dt>402</dt><dd>institutions</dd></div><div><dt>6,197</dt><dd>teacher accounts</dd></div><div><dt>25,463</dt><dd>student accounts</dd></div><div><dt>248,620</dt><dd>activities assigned</dd></div></dl>
+<p>These are totals for the platform over the years, including the company's own classes. They are not the number of people active every day.</p>
 <h2>What I still think about</h2>
 <p>I never sat down with the teachers myself. I worked from competitor research and from what our PMs brought back from tutoring centers. If I did it again, I would put a rough report in front of a teacher before designing a polished one, and ask only one question: what would you do next?</p>
-<p class="with">Made together with PMs and engineers. More than 400 institutions have joined the platform over the years.</p>
+<p class="with">Made together with PMs and engineers.</p>
 <nav class="on"><span class="when">Next</span><a href="im.html">Where did that parent's message go?</a><a class="all" href="index.html">All projects</a></nav>
 </article>
 </main>

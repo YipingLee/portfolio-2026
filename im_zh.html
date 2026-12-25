@@ -9,7 +9,7 @@
 <meta property="og:description" content="家長的訊息散在三個通訊軟體裡，我們把它們整理成看得到進度的案件。">
 <link rel="alternate" hreflang="en" href="im.html">
 <link rel="icon" href="img/favicon.ico">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
 <script src="js/site.js" defer></script>
 </head>
 <body>
@@ -21,8 +21,12 @@
 <div class="cover"><img src="img/banner-im.webp" width="2190" height="804" alt=""></div>
 <p>家長想調課，會直接傳訊息給輔導老師，有人用 LINE，有人用 WhatsApp，也有人用 WeChat。輔導老師要先把訊息轉給排課的同事，等對方回覆，再貼回去給家長。每一則都要這樣來回一次。</p>
 <p>最麻煩的是有人請假的時候。對話都在他自己的手機裡，代班的人根本不知道之前跟家長說了什麼。</p>
+<h2>先問大家平常怎麼處理</h2>
+<p>我訪談了客服、輔導老師、排課人員和主管，請他們說說平常怎麼處理家長的訊息，再把訪談和會議記錄整理過一遍。問題主要有四個，後來的設計也是從這裡來的。</p>
+<table class="finds"><thead><tr><th>聽到的問題</th><th>後來的做法</th></tr></thead><tbody><tr><td>訊息分散在 LINE、WhatsApp 和 WeChat，沒有完整紀錄。</td><td data-h="後來的做法">把提問和對話放進家長 App，紀錄都留在同一個地方。</td></tr><tr><td>大約一半的家長會跳過客服，直接找輔導老師。</td><td data-h="後來的做法">案件可以認領和指派，隨時看得到是誰負責。</td></tr><tr><td>每位輔導老師一週大約花 100 分鐘在轉傳訊息。</td><td data-h="後來的做法">「我的案件」只會列出自己負責的案件。</td></tr><tr><td>常見問題一直重複回答，每個人的說法也不太一樣。</td><td data-h="後來的做法">加入罐頭訊息，由後台統一管理。</td></tr></tbody></table>
+<p>「一半的家長」和「100 分鐘」都是當時的推估，不是系統統計出來的數字。</p>
 <h2>為什麼不做聊天室就好</h2>
-<p>我先找了客服、輔導老師、排課人員和主管聊他們平常怎麼處理訊息。一開始最容易想到的，就是做一個自己的聊天室。但聊天室一樣會洗版，也一樣看不出來這件事是誰在處理。</p>
+<p>一開始最容易想到的，就是做一個自己的聊天室。但聊天室一樣會洗版，也一樣看不出來這件事是誰在處理。</p>
 <p>所以我們改用案件的方式。家長每提出一個問題，就會開一個案件，上面有問題類型、負責人和處理狀態，相關對話也都在裡面。步驟確實比直接聊天多一點，但有人請假時，其他人馬上就能接手。</p>
 <figure class="phones" style="--n:4"><img src="img/im-ask_a_quesion_1.webp" width="480" height="1016" alt="家長 App 畫面 1" loading=lazy><img src="img/im-ask_a_quesion_2.webp" width="480" height="1016" alt="家長 App 畫面 2" loading=lazy><img src="img/im-ask_a_quesion_3.webp" width="480" height="1016" alt="家長 App 畫面 3" loading=lazy><img src="img/im-ask_a_quesion_4.webp" width="480" height="1016" alt="家長 App 畫面 4" loading=lazy></figure>
 <p>家長要先選問題類型才能開始輸入。雖然多了一個步驟，但問題可以直接送到負責的人那邊，不用再轉來轉去。</p>
@@ -31,10 +35,14 @@
 <figure><img src="img/im-dashboard.webp" width="1500" height="919" alt="待回覆案件的儀表板" loading=lazy></figure>
 <p>輔導老師也有自己的案件頁，只會看到自己負責的案件。</p>
 <figure><img src="img/im-my_task.webp" width="1500" height="919" alt="輔導自己的案件頁" loading=lazy></figure>
+<p>遇到常見問題，可以直接選罐頭訊息回覆，不用每次重打。</p>
+<figure><img src="img/im-canned.webp" width="1600" height="980" alt="選擇罐頭訊息" loading=lazy></figure>
 <h2>三個月要上線</h2>
 <p>我們只有三個月，要同時做 Web、iOS 和 Android，所以聊天功能直接用 Sendbird，沒有自己開發。缺點是搜尋和訊息保存會受限於他們的服務。</p>
 <h2>後來發現少記了一件事</h2>
-<p>上線前我們估算過，整個團隊每週大概可以少花 50 小時在轉傳訊息。但上線後沒有再實際量一次，所以我也不知道最後到底省了多少。如果可以重來，我會在上線前就先把原本花的時間記錄下來，之後才有得比較。</p>
+<p>上線前，我們估算過新系統可以省下多少轉傳訊息的時間。</p>
+<dl class="stats"><div><dt>100 分鐘</dt><dd>每位輔導老師，每週</dd></div><div><dt>30 位</dt><dd>輔導老師</dd></div><div><dt>50 小時</dt><dd>整個團隊每週可省下（推估）</dd></div></dl>
+<p>但上線後沒有再實際量一次，所以我也不知道最後到底省了多少。如果可以重來，我會在上線前就先把原本花的時間記錄下來，之後才有得比較。</p>
 <p class="with">這個專案是和 PM、工程師、客服和輔導老師一起完成的。</p>
 <nav class="on"><span class="when">下一篇</span><a href="oneanswer_zh.html">寫作業卡住的時候，<wbr>可以問誰？</a><a class="all" href="index_zh.html">回到所有專案</a></nav>
 </article>

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stuck on one question at night | Phoebe</title>
-<meta name="description" content="One month to connect a student who is stuck with a teacher who can help.">
+<meta name="description" content="Take a photo and ask a real teacher. Built in one month, with more than three times the questions by the third.">
 <meta property="og:title" content="Stuck on one question at night | Phoebe">
-<meta property="og:description" content="One month to connect a student who is stuck with a teacher who can help.">
+<meta property="og:description" content="Take a photo and ask a real teacher. Built in one month, with more than three times the questions by the third.">
 <link rel="alternate" hreflang="zh-Hant" href="oneanswer_zh.html">
 <link rel="icon" href="img/favicon.ico">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/style.css?v=6">
 <script src="js/site.js" defer></script>
 </head>
 <body>
@@ -17,11 +17,11 @@
 <nav class="top wrap" aria-label="Main"><a class="me" href="index.html">Phoebe</a><a href="index.html">Projects</a><a href="about.html">About</a><a href="oneanswer_zh.html" lang="zh-Hant">中文</a></nav>
 <main id="main" class="wrap">
 <article class="post" style="--tint:#FFCF27">
-<header><span class="when">2024</span><h1>Stuck on one question at night</h1><p class="lead">One month to connect a student who is stuck with a teacher who can help.</p></header>
+<header><span class="when">2024</span><h1>Stuck on one question at night</h1><p class="lead">Take a photo and ask a real teacher. Built in one month, with more than three times the questions by the third.</p></header>
 <div class="cover"><img src="img/banner-oneanswer.webp" width="1460" height="536" alt=""></div>
 <p>You are doing homework alone and one question makes no sense. Searching gives you similar questions, never that one. AI answers right away, and is sometimes confidently wrong.</p>
 <p>OneAnswer lets you photograph the question and ask a real teacher. The idea came from inside the company, and we had one month to make a first version.</p>
-<dl class="stats"><div><dt>1 month</dt><dd>to release the first version</dd></div><div><dt>4 steps</dt><dd>ask, accept, solve, rate</dd></div><div><dt>3 places</dt><dd>parent app, teacher app and web, back office</dd></div></dl>
+<dl class="stats"><div><dt>3x+</dt><dd>questions in month three, compared with month one</dd></div><div><dt>1 month</dt><dd>to release the first version</dd></div><div><dt>4 steps</dt><dd>ask, accept, solve, rate</dd></div><div><dt>3 places</dt><dd>parent app, teacher app and web, back office</dd></div></dl>
 <figure class="phones odd" style="--n:3"><img src="img/oa-question_submission_1.webp" width="335" height="689" alt="Asking a question in the parent app 1" loading=lazy><img src="img/oa-question_submission_2.webp" width="335" height="689" alt="Asking a question in the parent app 2" loading=lazy><img src="img/oa-question_submission_4.webp" width="336" height="689" alt="Asking a question in the parent app 3" loading=lazy></figure>
 <h2>It looked like one feature</h2>
 <p>Then we drew it out. The student asks in one app, the teacher answers in another, or on the web, and the back office keeps the record and works out what the teacher is paid. One small question passes through all of it.</p>
@@ -31,10 +31,13 @@
 <p>Geometry is painful to explain by typing. Teachers can write on the question with a whiteboard and record it, and students can replay it later. We capped recordings at four minutes to keep storage reasonable, which is enough for most questions and too short for a few.</p>
 <figure><img src="img/oa-whiteboard_recording_2.webp" width="698" height="428" alt="Explaining a maths question on the whiteboard" loading=lazy></figure>
 <h2>Then people used it</h2>
-<p>Once people were using it, we found problems we hadn't seen on paper, and fixed them step by step.</p>
+<p>After launch, people really did ask, and more of them every month. By the third month there were more than three times as many questions as in the first.</p>
+<p>Later I looked at when questions came in between May and July 2025. Nearly half were sent between 7 and 11 at night, and half of all questions were maths. It was close to what we had pictured at the start: doing homework alone in the evening, stuck on one question, with nobody around to ask.</p>
+<p>Real use also brought up things we hadn't seen while drawing the flow, so we kept adjusting.</p>
 <table class="finds"><thead><tr><th>What we found</th><th>What we changed</th></tr></thead><tbody><tr><td>Some teachers accepted a question and never finished it.</td><td data-h="What we changed">An “abandoned” status in the back office, added the same month, and monitoring for unusual cases later.</td></tr><tr><td>Some answers got low ratings.</td><td data-h="What we changed">Rating filters, so managers could find and review them.</td></tr><tr><td>Explaining clearly takes teachers time.</td><td data-h="What we changed">AI suggestions the teacher can start from.</td></tr></tbody></table>
 <p>We didn't measure how much these changes helped.</p>
-<p>What I missed was time. We could not tell how long a student waited from how long the teacher spent solving. Next time I would log four moments from day one: sent, accepted, first reply, closed.</p>
+<p>Another thing only became clear from a later usage report: nearly half of the questions were answered by the same small group of teachers. It looked as if many teachers could take questions, but the service leaned on a few of them.</p>
+<p>In the first half of 2024, around 60 to 70 percent of questions each month were closed within an hour. But we could only see when a question was sent and when it was closed, not whether the time in between was a student waiting or a teacher explaining. If I did it again, I would also record when a question is accepted and when the first reply goes out.</p>
 <p class="with">Made together with PMs and engineers.</p>
 <nav class="on"><span class="when">Next</span><a href="ilife.html">Why would an adult need help?</a><a class="all" href="index.html">All projects</a></nav>
 </article>

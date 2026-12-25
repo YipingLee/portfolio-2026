@@ -15,8 +15,9 @@ p{text-wrap:pretty}
 .skip{position:absolute;left:-9999px}.skip:focus{left:20px;top:8px;background:#fff;padding:8px 16px;z-index:9}
 .wrap{max-width:1000px;margin:0 auto;padding:0 24px}
 
-.top{display:flex;flex-wrap:wrap;gap:4px 24px;padding-top:22px;padding-bottom:22px;font-size:16px}
-.top a{text-decoration:none;padding:6px 0}
+.top{display:flex;flex-wrap:wrap;gap:4px 20px;padding-top:22px;padding-bottom:22px;font-size:16px}
+.top a{text-decoration:none;padding:10px 0}
+.top [aria-current]{text-decoration:underline;text-decoration-thickness:2px}
 .top a:hover{text-decoration:underline}
 .top .me{font-weight:700;margin-right:auto}
 
@@ -62,6 +63,8 @@ p{text-wrap:pretty}
 .on a{display:block;font-size:clamp(1.4rem,3vw,1.9rem);font-weight:700;line-height:1.35;text-decoration:none;margin-top:4px}
 .on a:hover{text-decoration:underline;text-decoration-thickness:.06em}
 
+.on .all{display:inline-block;font-size:16px;font-weight:400;color:var(--link);text-decoration:underline;margin-top:20px;padding:8px 0}
+
 footer.wrap{margin-top:88px;padding-top:32px;padding-bottom:48px;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px}
 footer span{margin-right:auto;color:var(--soft)}
 footer a{color:var(--link)}
@@ -77,3 +80,4 @@ footer a{color:var(--link)}
   .on{margin-top:56px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.on .go{color:var(--link);text-decoration:underline;text-decoration-thickness:.06em;font-size:1.3rem}

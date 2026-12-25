@@ -3,30 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Customer service IM | Yiping Lee</title>
-<meta name="description" content="Parents were messaging advisors on LINE, WhatsApp and WeChat, and requests got lost in private chats. I turned each request into a case with an owner and a status.">
-<meta property="og:title" content="Customer service IM | Yiping Lee">
-<meta property="og:description" content="Parents were messaging advisors on LINE, WhatsApp and WeChat, and requests got lost in private chats. I turned each request into a case with an owner and a status.">
-<link rel="alternate" hreflang="zh-Hant" href="https://yipinglee.com/im_zh.html">
+<title>Where did that parent&#x27;s message go? | Phoebe</title>
+<meta name="description" content="Three chat apps, a lot of forwarding, and the decision to stop treating messages as chat.">
+<meta property="og:title" content="Where did that parent&#x27;s message go? | Phoebe">
+<meta property="og:description" content="Three chat apps, a lot of forwarding, and the decision to stop treating messages as chat.">
+<link rel="alternate" hreflang="zh-Hant" href="im_zh.html">
 <link rel="icon" href="img/favicon.ico">
-<link rel="stylesheet" href="css/v2.css">
+<link rel="stylesheet" href="css/style.css">
 <script src="js/site.js" defer></script>
 </head>
-<body class="v2">
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="v2-head"><div class="v2-bar">
-  <a class="v2-name" href="index.html">Yiping Lee (Phoebe)</a>
-  <nav aria-label="Main"><a href="index.html#work">Work</a><a href="about.html">About</a><a href="mailto:yiping.lee012@gmail.com">Email</a><a href="im_zh.html" lang="zh-Hant">中文</a></nav>
-</div></header>
-<main id="main">
-<div style="--tint:var(--sky)">
-<div class="case-top"><div class="wrap"><h1>Customer service messaging for parents, advisors and support</h1><p class="sum">Parents were messaging advisors on LINE, WhatsApp and WeChat, and requests got lost in private chats. I turned each request into a case with an owner and a status.</p><dl><div><dt>My role</dt><dd>Lead UI/UX designer: interviews, workflow, information architecture, UI/UX</dd></div><div><dt>Timeline</dt><dd>MVP in 3 months, released 2024</dd></div><div><dt>Platforms</dt><dd>Web, iOS and Android</dd></div></dl></div><img src="img/v2/banner-im.webp" width="2190" height="804" alt="" class=banner></div>
-<section class="sec wrap"><h2>The problem</h2><div class="body"><p>Parents contacted their advisor through whichever chat app they already used. Advisors then forwarded each message by hand to customer service, scheduling or technical support.</p><ul><li>Conversations sat in personal accounts, so nobody else could see the history.</li><li>When an advisor took leave or left, cases had to be handed over by hand.</li><li>The team estimated that about half of parents skipped customer service entirely.</li></ul></div></section><section class="sec wrap"><h2>What each role needed</h2><div class="body"><p>I interviewed customer service staff, advisors, scheduling administrators and internal leads, then wrote down one need per role to keep the scope honest.</p><dl class="needs"><div><dt>Parent</dt><dd>Ask through an official channel and see whether someone is handling it.</dd></div><div><dt>Customer service</dt><dd>Get new cases inside the tool they already work in.</dd></div><div><dt>Advisor</dt><dd>See only the cases assigned to them.</dd></div><div><dt>Manager</dt><dd>Know how many cases are open, with whom, and for how long.</dd></div></dl></div></section><section class="sec wrap"><h2 class="full">How a request moves now</h2><ol class="flow full" style="--n:4"><li><b>Ask</b><span>Parent picks a topic in the app and writes the question.</span></li><li><b>Claim or assign</b><span>Customer service takes the case, or assigns it to the right person.</span></li><li><b>Reply</b><span>The conversation stays inside the case, with saved replies for common questions.</span></li><li><b>Close</b><span>Status, owner and history stay on record for the next person.</span></li></ol></section><section class="sec wrap"><h2 class="full">Three decisions that shaped it</h2><table class="table full"><thead><tr><th scope="col">Decision</th><th scope="col">Instead of</th><th scope="col">Why</th><th scope="col">What it cost</th></tr></thead><tbody><tr><td>Put it in our own app</td><td data-l="Instead of">Staying on LINE</td><td data-l="Why">It can connect to leave requests and scheduling, and records stay with the company.</td><td data-l="What it cost">We had to move parents off a habit.</td></tr><tr><td>Cases</td><td data-l="Instead of">An open chat room</td><td data-l="Why">A case has an owner and a status, so it can be handed over and counted.</td><td data-l="What it cost">It feels heavier than chatting.</td></tr><tr><td>Build on Sendbird</td><td data-l="Instead of">Building messaging ourselves</td><td data-l="Why">Three platforms had to ship in three months.</td><td data-l="What it cost">We accepted the vendor's limits on search and message retention.</td></tr></tbody></table></section><section class="shot wrap"><figure><figcaption><h2>One queue instead of many inboxes</h2><p>New cases appear as cards with topic, parent and time. Anything left for 30 minutes is flagged, and one button claims it.</p></figcaption><div class="stage"><img src="img/v2/im-dashboard.webp" width="1500" height="919" alt="Case dashboard with a grid of waiting cases" loading=lazy></div></figure></section><section class="shot wrap"><figure><figcaption><h2>Advisors see their own work</h2><p>My Tasks lists only assigned cases beside the conversation, so replying does not mean searching first.</p></figcaption><div class="stage"><img src="img/v2/im-my_task.webp" width="1500" height="919" alt="My Tasks page with case list and conversation" loading=lazy></div></figure></section><section class="shot wrap"><figure><figcaption><h2>Parents always know the status</h2><p>Choosing a topic first routes the case correctly. Open and finished cases are separate, so a parent can check without asking again.</p></figcaption><div class="stage"><div class="phones" style="--n:4"><img src="img/v2/im-ask_a_quesion_1.webp" width="480" height="1016" alt="Parent app screen 1" loading=lazy><img src="img/v2/im-ask_a_quesion_2.webp" width="480" height="1016" alt="Parent app screen 2" loading=lazy><img src="img/v2/im-ask_a_quesion_3.webp" width="480" height="1016" alt="Parent app screen 3" loading=lazy><img src="img/v2/im-ask_a_quesion_4.webp" width="480" height="1016" alt="Parent app screen 4" loading=lazy></div></div></figure></section><section class="sec wrap"><h2>What changed</h2><div class="body"><ul><li>The MVP shipped on web, iOS and Android in three months.</li><li>Every request now has an owner, a status and a history that survives handover.</li><li>We estimated about 50 hours a week less message forwarding across the advisor team. This came from message volume and handling time before launch. It was not measured afterwards.</li></ul></div></section><section class="sec wrap"><h2>What I would do differently</h2><div class="body"><p>I would record a baseline before launch: time to first reply, time to resolution and parent satisfaction. Without it, we can show that parents used the channel, but not how much better the service became.</p></div></section>
-<nav class="next wrap" aria-label="Next case"><span class="soft">Next case</span><a href="onelink_plus.html">OneLink+ learning platform</a></nav></div>
+<nav class="top wrap" aria-label="Main"><a class="me" href="index.html">Phoebe</a><a href="about.html">About</a><a href="im_zh.html" lang="zh-Hant">中文</a></nav>
+<main id="main" class="wrap">
+<article class="post" style="--tint:#B9E2FF">
+<header><span class="when">2024</span><h1>Where did that parent's message go?</h1><p class="lead">Three chat apps, a lot of forwarding, and the decision to stop treating messages as chat.</p></header>
+<div class="cover"><img src="img/banner-im.webp" width="2190" height="804" alt=""></div>
+<p>A parent wants to change a class time, so they message their advisor on LINE. Another uses WhatsApp, another WeChat. The advisor copies the message to scheduling, waits, copies the answer back, and then does it again for the next one.</p>
+<p>It mostly worked, until someone took a day off. The history was in one person's phone, and nobody else could tell what had been promised.</p>
+<h2>A chat room wasn't the answer</h2>
+<p>I talked with customer service, advisors, the people who handle scheduling, and their managers. The obvious idea was to build our own chat. But a new chat room would have the same problem as the old ones: messages scroll away, and no one owns them.</p>
+<p>So we made each request a case. It has a topic, an owner and a status, and the conversation stays inside it. It is heavier than chatting, and we knew that. In return, someone can pick it up when you are away.</p>
+<figure class="phones" style="--n:4"><img src="img/im-ask_a_quesion_1.webp" width="480" height="1016" alt="Parent app screen 1" loading=lazy><img src="img/im-ask_a_quesion_2.webp" width="480" height="1016" alt="Parent app screen 2" loading=lazy><img src="img/im-ask_a_quesion_3.webp" width="480" height="1016" alt="Parent app screen 3" loading=lazy><img src="img/im-ask_a_quesion_4.webp" width="480" height="1016" alt="Parent app screen 4" loading=lazy></figure>
+<p>Parents choose a topic before they write. It is one extra tap, and it sends the question to the right person the first time.</p>
+<h2>On the other side</h2>
+<p>The team sees waiting cases as cards. If one sits for 30 minutes, it gets a red label. It is a small reminder that someone is still waiting.</p>
+<figure><img src="img/im-dashboard.webp" width="1500" height="919" alt="Dashboard of waiting cases" loading=lazy></figure>
+<p>Advisors have a page of their own, with only the cases assigned to them.</p>
+<figure><img src="img/im-my_task.webp" width="1500" height="919" alt="An advisor&#x27;s own cases" loading=lazy></figure>
+<h2>Three months</h2>
+<p>We had three months for web, iOS and Android, so we used Sendbird for the messaging itself instead of building it. That meant living with its limits on search and message history.</p>
+<h2>The number I don't have</h2>
+<p>Before launch we estimated the team would save around 50 hours of forwarding a week. We never measured it afterwards. So the honest answer is that I don't know. If I did it again, I would record the “before” while it still exists.</p>
+<p class="with">Made together with PMs, engineers, customer service and advisors.</p>
+<nav class="on"><span class="when">Read another</span><a href="oneanswer.html">Stuck on one question at night</a></nav>
+</article>
 </main>
-<footer class="v2-foot"><div class="v2-bar">
-  <div><a class="v2-mail" href="mailto:yiping.lee012@gmail.com">yiping.lee012@gmail.com</a><small>© 2026 Yiping Lee</small></div>
-  <a href="https://www.linkedin.com/in/yiping-lee/">LinkedIn</a>
-</div></footer>
+<footer class="wrap"><span>Yiping Lee (Phoebe), 2026</span><a href="mailto:yiping.lee012@gmail.com">Write to me</a><a href="https://www.linkedin.com/in/yiping-lee/">LinkedIn</a></footer>
 </body>
 </html>
